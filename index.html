@@ -1,1 +1,132 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Dashboard identitas pribadi Naufal Darisfa Susetya.">
+  <title>Naufal | Personal Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#overview"><span class="brand-mark">N</span><span>NAUFAL<span class="brand-dot">.</span></span></a>
+      <div class="side-label">MENU UTAMA</div>
+      <nav class="nav">
+        <a class="nav-link active" href="#overview"><span>▦</span> Overview</a>
+        <a class="nav-link" href="#profile"><span>◉</span> My Profile</a>
+        <a class="nav-link" href="#education"><span>▤</span> Education</a>
+        <a class="nav-link" href="#achievements"><span>✦</span> Achievements</a>
+        <a class="nav-link" href="#leadership"><span>♧</span> Leadership</a>
+        <a class="nav-link" href="#skills"><span>⌘</span> Skills & Interests</a>
+        <a class="nav-link" href="#goals"><span>◎</span> Goals & Vision</a>
+        <a class="nav-link" href="#principles"><span>❝</span> My Principles</a>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="status-dot"></div>
+        <div><strong>PERSONAL SPACE</strong><small>Growing every day</small></div>
+      </div>
+    </aside>
 
+    <main class="main">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" aria-label="Buka menu">☰</button>
+        <div class="breadcrumb">MY SPACE <span>/</span> DASHBOARD</div>
+        <div class="top-right"><span class="live-dot"></span><span>PERSONAL DASHBOARD</span></div>
+      </header>
+
+      <section class="welcome" id="overview">
+        <div>
+          <p class="eyebrow">WELCOME TO MY PERSONAL SPACE</p>
+          <h1>Keep growing,<br><span>keep becoming.</span></h1>
+          <p class="welcome-copy">Tempat untuk mengenal diri, mencatat perjalanan, dan membangun masa depan.</p>
+        </div>
+        <div class="hero-card">
+          <div class="avatar">N</div>
+          <div class="hero-name">NAUFAL DARISFA SUSETYA</div>
+          <div class="hero-role">PELAJAR · TECHNOLOGY & ENGINEERING ENTHUSIAST</div>
+          <div class="hero-line"></div>
+          <div class="hero-status"><span class="live-dot"></span> STUDENT STATUS</div>
+        </div>
+      </section>
+
+      <section class="section" aria-label="Ringkasan">
+        <div class="section-heading"><div><p class="eyebrow">AT A GLANCE</p><h2>Dashboard Overview</h2></div><span class="section-tag">01 / OVERVIEW</span></div>
+        <div class="stats-grid">
+          <article class="stat-card"><span class="stat-icon">▤</span><p>STATUS</p><h3>Pelajar SMA</h3><small>Class X · 2026</small></article>
+          <article class="stat-card"><span class="stat-icon">⌁</span><p>INTEREST</p><h3>Teknik</h3><small>Engineering & machines</small></article>
+          <article class="stat-card"><span class="stat-icon">✦</span><p>ACHIEVEMENTS</p><h3>4+ Prestasi</h3><small>Akademik & olahraga</small></article>
+          <article class="stat-card"><span class="stat-icon">♧</span><p>LEADERSHIP</p><h3>2 Peran</h3><small>Organisasi & komunitas</small></article>
+        </div>
+      </section>
+
+      <section class="section" id="profile">
+        <div class="section-heading"><div><p class="eyebrow">WHO I AM</p><h2>My Profile</h2></div><span class="section-tag">02 / PROFILE</span></div>
+        <div class="content-card profile-grid">
+          <div><p class="card-kicker">PERSONAL IDENTITY</p><h3>Naufal Darisfa Susetya</h3><p class="muted">Nama panggilan: Naufal</p><p class="bio">Seorang pelajar yang ingin terus bertumbuh, memperkuat karakter, mengembangkan kemampuan teknik, dan berusaha menjadi pemuda yang sukses dunia dan akhirat.</p></div>
+          <div class="info-list">
+            <div><span>Status</span><strong>Pelajar</strong></div>
+            <div><span>Sekolah</span><strong>SMA Taruna Muhammadiyah Gunungpring</strong></div>
+            <div><span>Kelas</span><strong>X</strong></div>
+            <div><span>Kepribadian</span><strong>Kalem</strong></div>
+            <div><span>Tokoh inspirasi</span><strong>B.J. Habibie</strong></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="education">
+        <div class="section-heading"><div><p class="eyebrow">LEARNING JOURNEY</p><h2>Education</h2></div><span class="section-tag">03 / EDUCATION</span></div>
+        <div class="timeline content-card">
+          <div class="timeline-item"><span class="timeline-point"></span><div><small>TAHAP 01</small><h3>Taman Kanak-kanak</h3><p class="muted">Pendidikan awal</p></div></div>
+          <div class="timeline-item"><span class="timeline-point"></span><div><small>TAHAP 02</small><h3>Sekolah Dasar</h3><p class="muted">Pendidikan dasar</p></div></div>
+          <div class="timeline-item"><span class="timeline-point"></span><div><small>TAHAP 03</small><h3>Sekolah Menengah Pertama</h3><p class="muted">Pendidikan menengah pertama</p></div></div>
+          <div class="timeline-item current"><span class="timeline-point"></span><div><small>2026 · CURRENT</small><h3>SMA Taruna Muhammadiyah Gunungpring</h3><p class="muted">Kelas X · Minat bidang teknik</p></div></div>
+        </div>
+      </section>
+
+      <section class="section" id="achievements">
+        <div class="section-heading"><div><p class="eyebrow">MILESTONES</p><h2>Achievements</h2></div><span class="section-tag">04 / ACHIEVEMENTS</span></div>
+        <div class="cards-grid">
+          <article class="content-card achievement"><span class="big-icon">✦</span><div class="card-kicker">SENI & AKADEMIK</div><h3>Juara 2 Seni Budaya</h3><p class="muted">Tingkat Kabupaten Kendal</p></article>
+          <article class="content-card achievement"><span class="big-icon">↗</span><div class="card-kicker">ATLETIK</div><h3>Juara 1 Lari 100 Meter</h3><p class="muted">Prestasi olahraga</p></article>
+          <article class="content-card achievement"><span class="big-icon">◇</span><div class="card-kicker">ATLETIK</div><h3>Juara 1 Lempar Lembing</h3><p class="muted">Prestasi olahraga</p></article>
+          <article class="content-card achievement"><span class="big-icon">⌁</span><div class="card-kicker">LARI JARAK JAUH</div><h3>Juara 1 Marathon</h3><p class="muted">Prestasi olahraga</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="leadership">
+        <div class="section-heading"><div><p class="eyebrow">RESPONSIBILITY & TEAMWORK</p><h2>Leadership Experience</h2></div><span class="section-tag">05 / LEADERSHIP</span></div>
+        <div class="cards-grid two">
+          <article class="content-card"><span class="big-icon">♧</span><div class="card-kicker">ORGANIZATION</div><h3>Ketua Pramuka</h3><p class="muted">Pengalaman memimpin kegiatan dan bekerja bersama anggota.</p></article>
+          <article class="content-card"><span class="big-icon">◎</span><div class="card-kicker">COMMUNITY</div><h3>Ketua Karang Taruna</h3><p class="muted">Pengalaman kepemimpinan dalam lingkungan masyarakat.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="skills">
+        <div class="section-heading"><div><p class="eyebrow">WHAT I LIKE TO EXPLORE</p><h2>Skills & Interests</h2></div><span class="section-tag">06 / INTERESTS</span></div>
+        <div class="content-card">
+          <div class="chip-group"><span class="chip">Teknik</span><span class="chip">Mesin</span><span class="chip">Motor</span><span class="chip">Bahasa Jepang</span><span class="chip">Daya juang</span><span class="chip">Teknologi</span></div>
+          <p class="muted skills-note">Bidang yang ingin terus dipelajari: teknik, teknologi, dan mesin.</p>
+        </div>
+      </section>
+
+      <section class="section" id="goals">
+        <div class="section-heading"><div><p class="eyebrow">THE FUTURE I AM BUILDING</p><h2>Goals & Vision</h2></div><span class="section-tag">07 / VISION</span></div>
+        <div class="cards-grid">
+          <article class="content-card"><div class="card-kicker">SHORT TERM</div><h3>Menguasai bidang teknik</h3><p class="muted">Membangun pengetahuan dan kemampuan secara bertahap.</p></article>
+          <article class="content-card"><div class="card-kicker">EDUCATION</div><h3>Kedinasan / UNHAN</h3><p class="muted">Mempersiapkan diri untuk melanjutkan pendidikan.</p></article>
+          <article class="content-card"><div class="card-kicker">CAREER</div><h3>Membangun kesuksesan</h3><p class="muted">Memiliki target besar dalam karier dan kemandirian finansial.</p></article>
+        </div>
+      </section>
+
+      <section class="section" id="principles">
+        <div class="section-heading"><div><p class="eyebrow">WHAT GUIDES ME</p><h2>My Principles</h2></div><span class="section-tag">08 / PRINCIPLES</span></div>
+        <div class="quote-card"><div class="quote-mark">“</div><blockquote>Jangan menyerah.</blockquote><p>Teruslah tumbuh layaknya laki-laki. Berpegang pada nilai agama, menjaga kecintaan kepada Tuhan, dan berusaha menjadi pemuda yang sukses dunia dan akhirat.</p></div>
+      </section>
+
+      <footer><span>NAUFAL<span class="brand-dot">.</span></span><p>PERSONAL DASHBOARD · KEEP GROWING, KEEP BECOMING.</p><small>© 2026 Naufal Darisfa Susetya</small></footer>
+    </main>
+  </div>
+</body>
+</html>
