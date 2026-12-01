@@ -4,9 +4,14 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio | Web Developer</title>
+
+    <title>Vicky | Personal Portfolio</title>
+
+    <meta name="description" content="Personal portfolio Vicky - Student & Web Developer">
 
     <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
         * {
             margin: 0;
             padding: 0;
@@ -14,126 +19,206 @@
             scroll-behavior: smooth;
         }
 
-        body {
-            font-family: Arial, sans-serif;
-            background: #080810;
-            color: white;
+        :root {
+            --bg: #080810;
+            --card: #12121f;
+            --purple: #a855f7;
+            --light-purple: #c084fc;
+            --white: #ffffff;
+            --gray: #aaa8b8;
         }
 
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: var(--bg);
+            color: var(--white);
+            overflow-x: hidden;
+        }
+
+        /* NAVBAR */
+
         header {
+            width: 100%;
+            padding: 20px 8%;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 22px 8%;
-            background: #0d0d18;
-            position: sticky;
+            position: fixed;
             top: 0;
-            z-index: 100;
-            border-bottom: 1px solid #252039;
+            z-index: 1000;
+            background: rgba(8,8,16,0.9);
+            backdrop-filter: blur(15px);
+            border-bottom: 1px solid #ffffff12;
         }
 
         .logo {
-            font-size: 24px;
-            font-weight: bold;
-            color: #a855f7;
+            font-size: 25px;
+            font-weight: 800;
+            color: var(--purple);
+        }
+
+        .logo span {
+            color: white;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
         }
 
         nav a {
             color: white;
             text-decoration: none;
-            margin-left: 25px;
-            transition: 0.3s;
+            margin-left: 28px;
+            font-size: 14px;
+            transition: .3s;
         }
 
         nav a:hover {
-            color: #a855f7;
+            color: var(--purple);
         }
 
-        section {
-            padding: 90px 8%;
+        .menu-btn {
+            display: none;
+            background: none;
+            color: white;
+            border: none;
+            font-size: 28px;
+            cursor: pointer;
         }
+
+        /* HERO */
 
         .hero {
-            min-height: 85vh;
+            min-height: 100vh;
+            padding: 130px 8% 70px;
             display: flex;
-            align-items: center;
             justify-content: space-between;
-            gap: 40px;
+            align-items: center;
+            gap: 50px;
+            background:
+                radial-gradient(circle at 80% 40%, #581c8730, transparent 35%);
         }
 
         .hero-text {
-            max-width: 600px;
+            max-width: 650px;
         }
 
-        .hero-text h3 {
-            color: #a855f7;
-            font-size: 20px;
-            margin-bottom: 15px;
-        }
-
-        .hero-text h1 {
-            font-size: 55px;
-            margin-bottom: 15px;
-        }
-
-        .hero-text h2 {
-            color: #a855f7;
-            font-size: 28px;
+        .welcome {
+            color: var(--light-purple);
+            letter-spacing: 4px;
+            font-size: 13px;
             margin-bottom: 20px;
         }
 
-        .hero-text p {
-            color: #b8b8c8;
-            line-height: 1.8;
+        .hero h1 {
+            font-size: clamp(42px, 6vw, 70px);
+            line-height: 1.2;
+            margin-bottom: 15px;
+        }
+
+        .hero h1 span {
+            color: var(--purple);
+        }
+
+        .hero h2 {
+            font-size: 25px;
+            color: var(--light-purple);
+            margin-bottom: 20px;
+        }
+
+        .hero p {
+            color: var(--gray);
+            line-height: 1.9;
+            max-width: 550px;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
         }
 
         .btn {
             display: inline-block;
-            margin-top: 25px;
-            padding: 13px 28px;
-            background: #9333ea;
+            padding: 13px 27px;
+            margin-top: 30px;
+            border-radius: 30px;
+            background: var(--purple);
             color: white;
             text-decoration: none;
-            border-radius: 30px;
-            transition: 0.3s;
+            font-weight: 600;
+            transition: .3s;
         }
 
         .btn:hover {
-            background: #7e22ce;
-            transform: translateY(-4px);
-            box-shadow: 0 0 20px #9333ea;
+            transform: translateY(-5px);
+            box-shadow: 0 0 25px #a855f7a0;
         }
 
-        .profile {
-            width: 260px;
-            height: 260px;
+        .btn-outline {
+            background: transparent;
+            border: 1px solid var(--purple);
+            color: var(--light-purple);
+        }
+
+        /* PROFILE */
+
+        .profile-box {
+            width: 300px;
+            height: 300px;
+            min-width: 300px;
             border-radius: 50%;
-            border: 5px solid #9333ea;
-            box-shadow: 0 0 40px #9333ea;
+            padding: 8px;
+            background: linear-gradient(135deg, #a855f7, #3b0764);
+            box-shadow: 0 0 50px #a855f755;
+            animation: float 4s ease-in-out infinite;
+        }
+
+        .profile-box img {
+            width: 100%;
+            height: 100%;
             object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid var(--bg);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* GENERAL SECTION */
+
+        section:not(.hero) {
+            padding: 100px 8%;
         }
 
         .section-title {
             text-align: center;
-            font-size: 35px;
-            margin-bottom: 40px;
+            font-size: 38px;
+            margin-bottom: 50px;
         }
 
         .section-title span {
-            color: #a855f7;
+            color: var(--purple);
         }
 
+        /* ABOUT */
+
         .about {
-            background: #10101c;
+            background: #10101b;
             text-align: center;
         }
 
         .about p {
-            max-width: 750px;
+            max-width: 800px;
             margin: auto;
-            color: #b8b8c8;
-            line-height: 1.9;
+            color: var(--gray);
+            line-height: 2;
         }
+
+        /* SKILLS */
 
         .skills-container,
         .projects-container {
@@ -143,261 +228,430 @@
         }
 
         .card {
-            background: #151522;
+            background: var(--card);
+            border: 1px solid #a855f725;
             padding: 30px;
-            border-radius: 15px;
+            border-radius: 18px;
             text-align: center;
-            border: 1px solid #302345;
-            transition: 0.3s;
+            transition: .4s;
         }
 
         .card:hover {
             transform: translateY(-10px);
-            border-color: #a855f7;
-            box-shadow: 0 0 20px #6b21a855;
+            border-color: var(--purple);
+            box-shadow: 0 0 25px #a855f730;
         }
 
-        .card h3 {
-            color: #c084fc;
+        .card .icon {
+            font-size: 40px;
             margin-bottom: 15px;
         }
 
-        .card p {
-            color: #b8b8c8;
-            line-height: 1.7;
+        .card h3 {
+            color: var(--light-purple);
+            margin-bottom: 12px;
         }
 
+        .card p {
+            color: var(--gray);
+            font-size: 14px;
+            line-height: 1.8;
+        }
+
+        /* PROJECT */
+
+        .project-number {
+            color: var(--purple);
+            font-size: 35px;
+            font-weight: 800;
+            margin-bottom: 10px;
+        }
+
+        /* CONTACT */
+
         .contact {
-            background: #10101c;
+            background: #10101b;
             text-align: center;
         }
 
         .contact p {
-            color: #b8b8c8;
-            margin-bottom: 12px;
+            color: var(--gray);
+            margin-bottom: 15px;
         }
+
+        .contact a:not(.btn) {
+            color: var(--light-purple);
+            text-decoration: none;
+        }
+
+        /* FOOTER */
 
         footer {
             padding: 25px;
             text-align: center;
             background: #080810;
-            color: #888;
+            color: var(--gray);
+            font-size: 13px;
+            border-top: 1px solid #ffffff12;
         }
 
-        @media (max-width: 768px) {
+        /* ANIMATION */
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(35px);
+            transition: 0.8s;
+        }
+
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* MOBILE */
+
+        @media(max-width: 768px) {
+
             header {
+                padding: 18px 6%;
+            }
+
+            .menu-btn {
+                display: block;
+            }
+
+            nav {
+                position: absolute;
+                top: 70px;
+                left: 0;
+                width: 100%;
+                background: #10101b;
                 flex-direction: column;
-                gap: 18px;
+                padding: 20px;
+                display: none;
+            }
+
+            nav.active {
+                display: flex;
             }
 
             nav a {
-                margin: 0 7px;
-                font-size: 13px;
+                margin: 12px 0;
             }
 
             .hero {
                 flex-direction: column-reverse;
                 text-align: center;
                 justify-content: center;
+                padding-top: 140px;
             }
 
-            .hero-text h1 {
-                font-size: 38px;
+            .profile-box {
+                width: 210px;
+                height: 210px;
+                min-width: 210px;
             }
 
-            .profile {
-                width: 190px;
-                height: 190px;
+            .hero p {
+                margin: auto;
+            }
+
+            .buttons {
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 42px;
+            }
+
+            .hero h2 {
+                font-size: 20px;
+            }
+
+            section:not(.hero) {
+                padding: 75px 6%;
+            }
+
+            .section-title {
+                font-size: 30px;
             }
         }
+
     </style>
 </head>
 
 <body>
 
-<header>
-    <div class="logo">MyPortfolio.</div>
+<!-- NAVBAR -->
 
-    <nav>
-        <a href="#home">Home</a>
-        <a href="#about">About</a>
-        <a href="#skills">Skills</a>
-        <a href="#projects">Projects</a>
-        <a href="#contact">Contact</a>
+<header>
+
+    <div class="logo">Vicky<span>.</span></div>
+
+    <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+    <nav id="navbar">
+        <a href="#home" onclick="closeMenu()">Home</a>
+        <a href="#about" onclick="closeMenu()">About</a>
+        <a href="#skills" onclick="closeMenu()">Skills</a>
+        <a href="#projects" onclick="closeMenu()">Projects</a>
+        <a href="#contact" onclick="closeMenu()">Contact</a>
     </nav>
+
 </header>
+
+<!-- HOME -->
 
 <section class="hero" id="home">
 
-    <div class="hero-text">
-        <h3>WELCOME TO MY PORTFOLIO</h3>
+    <div class="hero-text reveal">
 
-        <h1>Halo, Saya Nama Kamu</h1>
+        <div class="welcome">WELCOME TO MY PORTFOLIO</div>
+
+        <h1>Halo, Saya <span>Vicky</span></h1>
 
         <h2>Student & Web Developer</h2>
 
         <p>
-            Saya memiliki ketertarikan dalam teknologi,
-            desain, dan pengembangan website.
-            Saya senang belajar hal baru dan
-            mengembangkan kreativitas.
+            Selamat datang di website portfolio saya.
+            Saya memiliki ketertarikan dalam dunia teknologi,
+            programming, desain, dan pengembangan website.
+            Saya selalu bersemangat untuk belajar dan
+            menciptakan sesuatu yang baru.
         </p>
 
-        <a href="#projects" class="btn">Lihat Proyek Saya</a>
+        <div class="buttons">
+
+            <a href="#projects" class="btn">
+                Lihat Proyek
+            </a>
+
+            <a href="#contact" class="btn btn-outline">
+                Hubungi Saya
+            </a>
+
+        </div>
+
     </div>
 
-    <img
-        src="https://placehold.co/400x400/151522/a855f7?text=My+Photo"
-        class="profile"
-        alt="Foto Profil"
-    >
+    <div class="profile-box">
+        <img
+            src="foto-vicky.jpg"
+            alt="Foto Vicky"
+            onerror="this.style.display='none'"
+        >
+    </div>
 
 </section>
+
+<!-- ABOUT -->
 
 <section class="about" id="about">
 
-    <h2 class="section-title">Tentang <span>Saya</span></h2>
+    <div class="reveal">
 
-    <p>
-        Halo! Saya seorang pelajar yang memiliki
-        semangat belajar dan mengembangkan kemampuan
-        di bidang teknologi, programming, dan desain.
-        Saya ingin menjadi seorang Web Developer
-        yang profesional.
-    </p>
+        <h2 class="section-title">
+            Tentang <span>Saya</span>
+        </h2>
+
+        <p>
+            Halo! Nama saya Vicky. Saya adalah seorang
+            Student & Web Developer yang tertarik pada
+            perkembangan teknologi dan dunia digital.
+            Saya sedang mengembangkan kemampuan dalam
+            HTML, CSS, JavaScript, serta desain website.
+            Bagi saya, setiap proses belajar adalah
+            kesempatan untuk menjadi lebih baik.
+        </p>
+
+    </div>
 
 </section>
+
+<!-- SKILLS -->
 
 <section id="skills">
 
-    <h2 class="section-title">Keahlian <span>Saya</span></h2>
+    <h2 class="section-title reveal">
+        My <span>Skills</span>
+    </h2>
 
     <div class="skills-container">
 
-        <div class="card">
+        <div class="card reveal">
+            <div class="icon">🌐</div>
             <h3>HTML</h3>
-            <p>Membangun struktur halaman website.</p>
+            <p>
+                Membuat struktur dan kerangka
+                halaman website.
+            </p>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+            <div class="icon">🎨</div>
             <h3>CSS</h3>
-            <p>Mendesain tampilan website agar menarik.</p>
+            <p>
+                Mendesain tampilan website
+                agar menarik dan responsif.
+            </p>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+            <div class="icon">⚡</div>
             <h3>JavaScript</h3>
-            <p>Membuat website lebih interaktif.</p>
+            <p>
+                Membuat website menjadi
+                interaktif dan dinamis.
+            </p>
+        </div>
+
+        <div class="card reveal">
+            <div class="icon">💻</div>
+            <h3>Web Development</h3>
+            <p>
+                Mengembangkan website
+                modern dan kreatif.
+            </p>
         </div>
 
     </div>
 
 </section>
+
+<!-- PROJECTS -->
 
 <section id="projects">
 
-    <h2 class="section-title">Proyek <span>Saya</span></h2>
+    <h2 class="section-title reveal">
+        My <span>Projects</span>
+    </h2>
 
     <div class="projects-container">
 
-        <div class="card">
-            <h3>My Portfolio</h3>
-            <p>Website personal portfolio pertama saya.</p>
+        <div class="card reveal">
+            <div class="project-number">01</div>
+            <h3>Personal Portfolio</h3>
+            <p>
+                Website portfolio pribadi
+                untuk menampilkan profil dan keahlian.
+            </p>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+            <div class="project-number">02</div>
             <h3>Website Design</h3>
-            <p>Project desain website modern.</p>
+            <p>
+                Project desain website
+                dengan tampilan modern.
+            </p>
         </div>
 
-        <div class="card">
+        <div class="card reveal">
+            <div class="project-number">03</div>
             <h3>Coming Soon</h3>
-            <p>Proyek berikutnya akan segera hadir.</p>
+            <p>
+                Proyek menarik lainnya
+                akan segera hadir.
+            </p>
         </div>
 
     </div>
 
 </section>
 
+<!-- CONTACT -->
+
 <section class="contact" id="contact">
 
-    <h2 class="section-title">Hubungi <span>Saya</span></h2>
+    <h2 class="section-title reveal">
+        Contact <span>Me</span>
+    </h2>
 
-    <p>Email: emailkamu@example.com</p>
-    <p>Instagram: @usernamekamu</p>
+    <div class="reveal">
 
-    <a href="mailto:emailkamu@example.com" class="btn">
-        Kirim Email
-    </a>
+        <p>
+            Tertarik untuk bekerja sama atau ingin
+            mengenal saya lebih jauh?
+        </p>
+
+        <p>
+            Email:
+            <a href="mailto:opoman@gmail.com">
+                opoman@gmail.com
+            </a>
+        </p>
+
+        <p>
+            Instagram:
+            <a
+                href="https://www.instagram.com/naufalvbahtera_0/"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                @naufalvbahtera_0
+            </a>
+        </p>
+
+        <a href="mailto:opoman@gmail.com" class="btn">
+            Kirim Pesan
+        </a>
+
+    </div>
 
 </section>
 
+<!-- FOOTER -->
+
 <footer>
-    <p>© 2026 MyPortfolio. Dibuat dengan ❤️</p>
+
+    <p>
+        © 2026 Vicky. All Rights Reserved.
+    </p>
+
+    <p>
+        Designed with ❤️ by Vicky
+    </p>
+
 </footer>
 
-</body>
-</html>
+<!-- JAVASCRIPT -->
 
+<script>
 
-<!DOCTYPE html>
-<html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Portfolio</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
+    function toggleMenu() {
+        document.getElementById("navbar")
+            .classList.toggle("active");
+    }
 
-    <header>
-        <div class="logo">MyPortfolio.</div>
+    function closeMenu() {
+        document.getElementById("navbar")
+            .classList.remove("active");
+    }
 
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-        </nav>
-    </header>
+    const reveals = document.querySelectorAll(".reveal");
 
-    <section id="home" class="hero">
-        <div>
-            <p>WELCOME TO MY PORTFOLIO</p>
-            <h1>Halo, Saya <span>naufal darisfa susetya</span></h1>
-            <h2>Student & Web Developer</h2>
-            <p>
-                Saya tu manusia biasa anjayy.
-            </p>
-            <a href="#projects" class="btn">Lihat Proyek Saya</a>
-        </div>
-    </section>
+    function revealElements() {
 
-    <section id="about">
-        <h2>Tentang Saya</h2>
-        <p>
-            ngomong"soal cintaa saya kalah terus tauu
-        </p>
-    </section>
+        reveals.forEach(element => {
 
-    <section id="skills">
-        <h2>Keahlian Saya</h2>
-        <p>saya bisa menaklukan hati kamu</p>
-    </section>
+            const position =
+                element.getBoundingClientRect().top;
 
-    <section id="projects">
-        <h2>Proyek Saya</h2>
-        <p>saya akan meretas hati"para janda muda.</p>
-    </section>
+            const screenHeight = window.innerHeight;
 
-    <section id="contact">
-        <h2>Hubungi Saya</h2>
-        <p>ig naufalvbahtera_0</p>
-    </section>
+            if (position < screenHeight - 80) {
+                element.classList.add("active");
+            }
 
-    <footer>
-        <p>© 2026 My Portfolio. All Rights Reserved.</p>
-    </footer>
+        });
+
+    }
+
+    window.addEventListener("scroll", revealElements);
+
+    revealElements();
+
+</script>
 
 </body>
 </html>
